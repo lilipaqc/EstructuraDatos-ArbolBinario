@@ -1,0 +1,14 @@
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\bin\Debug\net10.0\ArbolBST.exe
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\bin\Debug\net10.0\ArbolBST.deps.json
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\bin\Debug\net10.0\ArbolBST.runtimeconfig.json
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\bin\Debug\net10.0\ArbolBST.dll
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\bin\Debug\net10.0\ArbolBST.pdb
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.AssemblyInfoInputs.cache
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.AssemblyInfo.cs
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.csproj.CoreCompileInputs.cache
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.dll
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\refint\ArbolBST.dll
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.pdb
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ArbolBST.genruntimeconfig.cache
+C:\Users\Hp\OneDrive\Documentos\C# Projects\ArbolBST\obj\Debug\net10.0\ref\ArbolBST.dll
